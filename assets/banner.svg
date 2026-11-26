@@ -1,0 +1,99 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 70) rotate(135) scale(340)">
+      <stop stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 260) rotate(45) scale(280)">
+      <stop stop-color="#2DD4BF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow1)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="15" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="64" y="46" width="84" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Decorative Data Pipeline / Analytics Graph (Right Side) -->
+  <g opacity="0.92">
+    <!-- Bar chart motif -->
+    <rect x="850" y="176" width="22" height="58" rx="5" fill="#1E293B" stroke="#334155"/>
+    <rect x="886" y="148" width="22" height="86" rx="5" fill="#1E3A5F" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <rect x="922" y="160" width="22" height="74" rx="5" fill="#1E293B" stroke="#334155"/>
+    <rect x="958" y="122" width="22" height="112" rx="5" fill="#134E4A" stroke="#2DD4BF" stroke-opacity="0.55"/>
+    <rect x="994" y="138" width="22" height="96" rx="5" fill="#1E293B" stroke="#334155"/>
+    <rect x="1030" y="96" width="22" height="138" rx="5" fill="#1E3A5F" stroke="#38BDF8" stroke-opacity="0.7"/>
+    <rect x="1066" y="78" width="22" height="156" rx="5" fill="#312E81" stroke="#818CF8" stroke-opacity="0.7"/>
+
+    <!-- Trend line -->
+    <path d="M 861 162 L 897 132 L 933 144 L 969 106 L 1005 120 L 1041 80 L 1077 62" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="861" cy="162" r="4.5" fill="#38BDF8"/>
+    <circle cx="897" cy="132" r="4.5" fill="#38BDF8"/>
+    <circle cx="933" cy="144" r="4.5" fill="#2DD4BF"/>
+    <circle cx="969" cy="106" r="4.5" fill="#2DD4BF"/>
+    <circle cx="1005" cy="120" r="4.5" fill="#2DD4BF"/>
+    <circle cx="1041" cy="80" r="4.5" fill="#818CF8"/>
+    <circle cx="1077" cy="62" r="6" fill="#0B1120" stroke="#818CF8" stroke-width="3"/>
+
+    <!-- Base axis -->
+    <line x1="836" y1="236" x2="1104" y2="236" stroke="#334155" stroke-width="1.5"/>
+  </g>
+
+  <!-- Main Text -->
+  <text x="64" y="92" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5">
+    PORTFÓLIO DE DADOS • PROJETO RODRIGO ALBUQUERQUE
+  </text>
+
+  <text x="64" y="150" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700">
+    Rodrigo Albuquerque
+  </text>
+
+  <text x="64" y="190" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">
+    Análise de Dados  •  Engenharia de Dados  •  Pipelines &amp; BI
+  </text>
+
+  <!-- Pills -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="64" y="218" width="90" height="30" rx="15" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="109" y="238" fill="#7DD3FC" text-anchor="middle">Python</text>
+
+    <rect x="166" y="218" width="72" height="30" rx="15" fill="#0D3331" stroke="#2DD4BF" stroke-opacity="0.4"/>
+    <text x="202" y="238" fill="#5EEAD4" text-anchor="middle">SQL</text>
+
+    <rect x="250" y="218" width="106" height="30" rx="15" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.4"/>
+    <text x="303" y="238" fill="#C7D2FE" text-anchor="middle">ETL / ELT</text>
+
+    <rect x="368" y="218" width="112" height="30" rx="15" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="424" y="238" fill="#7DD3FC" text-anchor="middle">Power BI</text>
+
+    <rect x="492" y="218" width="136" height="30" rx="15" fill="#0D3331" stroke="#2DD4BF" stroke-opacity="0.4"/>
+    <text x="560" y="238" fill="#5EEAD4" text-anchor="middle">Data Pipelines</text>
+  </g>
+
+  <!-- Subtle bottom accent line -->
+  <line x1="64" y1="274" x2="760" y2="274" stroke="url(#lineGrad)" stroke-width="1.5"/>
+</svg>

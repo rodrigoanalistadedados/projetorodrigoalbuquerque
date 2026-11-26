@@ -1,0 +1,82 @@
+# =========================
+# Python & Ambientes Virtuais
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.python-version
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# =========================
+# Dados Locais & Arquivos Grandes
+# (Evita subir bases sensíveis ou pesadas para o GitHub)
+# =========================
+data/raw/
+data/interim/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.dump
+*.bak
+
+# Exceção para amostras pequenas documentadas, se desejar versionar:
+!data/sample/*.csv
+
+# =========================
+# Credenciais & Variáveis de Ambiente
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+secrets/
+
+# =========================
+# dbt, Spark, Airflow & Logs
+# =========================
+target/
+dbt_packages/
+logs/
+*.log
+metastore_db/
+derby.log
+spark-warehouse/
+
+# =========================
+# Power BI / BI temporários
+# =========================
+*.pbix.tmp
+*.pbit.tmp
+
+# =========================
+# IDEs & Sistema Operacional
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
