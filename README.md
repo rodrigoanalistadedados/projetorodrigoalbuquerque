@@ -19,7 +19,7 @@
 
 Bem-vindo(a)! Este repositório reúne meus projetos práticos, estudos de caso, pipelines e análises voltados para **Análise de Dados** e **Engenharia de Dados**.
 
-O objetivo é demonstrar a jornada completa do dado — da **ingestão e modelagem** até a **análise exploratória, indicadores de negócio e visualização em dashboards** — sempre com foco em clareza, reprodutibilidade e impacto real na tomada de decisão.
+Cada projeto fica organizado em sua própria pasta dentro de [`projetos/`](./projetos/), reunindo de ponta a ponta todas as partes que o compõem — da **ingestão e modelagem** até a **análise exploratória, SQL e visualização em dashboards**.
 
 ---
 
@@ -27,28 +27,29 @@ O objetivo é demonstrar a jornada completa do dado — da **ingestão e modelag
 
 ```text
 projetorodrigoalbuquerque/
-├── analise-de-dados/       # Análises exploratórias (EDA), estudos de caso e notebooks
-├── engenharia-de-dados/    # Pipelines ETL/ELT, ingestão, transformação e automação
-├── sql/                    # Modelagem de dados, consultas analíticas e otimização
-├── dashboards/             # Projetos de BI, storytelling visual e documentação de KPIs
-├── assets/                 # Identidade visual e imagens de apoio
-├── .gitignore              # Regras para proteger credenciais e arquivos pesados de dados
-├── LICENSE                 # Licença MIT
-└── README.md               # Documentação principal
+├── projetos/                       # Todos os projetos do portfólio
+│   └── _template-projeto/          # Estrutura padrão de cada projeto
+│       ├── analise-de-dados/       # Análises exploratórias (EDA) e notebooks
+│       ├── engenharia-de-dados/    # Pipelines ETL/ELT, ingestão e transformação
+│       ├── sql/                    # Modelagem de dados e consultas analíticas
+│       ├── dashboards/             # Painéis de BI, prints e documentação de KPIs
+│       └── README.md               # Documentação individual do projeto
+├── assets/                         # Identidade visual e imagens de apoio
+├── .gitignore                      # Regras para proteger credenciais e arquivos pesados de dados
+├── LICENSE                         # Licença MIT
+└── README.md                       # Documentação principal
 ```
 
 ---
 
 ## Projetos em Destaque
 
-> *Espaço preparado para receber os próximos projetos — conforme forem publicados, basta atualizar os links abaixo.*
+> *Cada novo projeto adicionado em [`projetos/`](./projetos/) será listado abaixo com seu link direto.*
 
-| Projeto | Área | Principais Tecnologias | Status |
+| Projeto | Descrição | Principais Tecnologias | Status |
 | :--- | :--- | :--- | :---: |
-| [Análises Exploratórias e KPIs](./analise-de-dados/) | Análise de Dados | `Python` `Pandas` `SQL` | 🚧 Em breve |
-| [Pipelines ETL / ELT](./engenharia-de-dados/) | Engenharia de Dados | `Python` `SQL` `Docker` | 🚧 Em breve |
-| [Consultas e Modelagem Analítica](./sql/) | SQL & Modelagem | `PostgreSQL` `SQL` | 🚧 Em breve |
-| [Painéis Gerenciais e BI](./dashboards/) | Visualização / BI | `Power BI` `DAX` `Excel` | 🚧 Em breve |
+| [Modelo Base de Projeto](./projetos/_template-projeto/) | Template padronizado com a estrutura completa para novos projetos ponta a ponta. | `Python` `SQL` `Power BI` | ✅ Pronto |
+| *Próximo projeto em breve* | *Espaço reservado para o primeiro projeto prático publicado.* | `Em definição` | 🚧 Em breve |
 
 ---
 
@@ -85,7 +86,7 @@ projetorodrigoalbuquerque/
 ## Boas Práticas Adotadas
 
 - **Segurança em primeiro lugar:** arquivos `.env`, credenciais e bases sensíveis são bloqueados no [`.gitignore`](./.gitignore).
-- **Documentação orientada a negócio:** cada projeto explica o problema, a arquitetura/metodologia e os resultados obtidos.
+- **Projetos autocontidos:** cada pasta dentro de [`projetos/`](./projetos/) reúne código, consultas, análises, visualizações e documentação do mesmo case.
 - **Reprodutibilidade:** organização padronizada de diretórios e instruções claras para execução local.
 
 ---
