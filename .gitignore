@@ -26,6 +26,10 @@ build/
 # =========================
 data/raw/
 data/interim/
+
+# Coleta local (scripts e dados de scraping NAO sobem para o Git)
+coleta-local/
+**/coleta-local/
 *.csv
 *.xlsx
 *.xls
